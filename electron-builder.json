@@ -1,0 +1,32 @@
+{
+  "appId": "com.yourcompany.cafesystem",
+  "productName": "Cafe System",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "frontend/dist/**/*",
+    "electron/**/*"
+  ],
+  "extraResources": [
+    {
+      "from": "backend/dist",
+      "to": "backend/dist"
+    },
+    {
+      "from": "backend/node_modules",
+      "to": "backend/node_modules"
+    }
+  ],
+  "asar": true,
+  "asarUnpack": [
+    "backend/dist/**/*",
+    "backend/node_modules/**/*"
+  ],
+  "nodeGypRebuild": false,
+  "npmRebuild": false,
+  "win": {
+    "target": "nsis",
+    "icon": "assets/icon.ico"
+  }
+}
